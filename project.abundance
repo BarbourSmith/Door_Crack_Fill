@@ -40,8 +40,8 @@
         },
         {
           "atomType": "Import",
-          "x": 0.3929,
-          "y": 0.4023,
+          "x": 0.3981,
+          "y": 0.3824,
           "uniqueID": "id-7293",
           "fileName": "AbundanceScan-2026-12-12_142123.glb",
           "name": "Import",
@@ -100,8 +100,8 @@
         },
         {
           "atomType": "Import",
-          "x": 0.45,
-          "y": 0.2,
+          "x": 0.4577,
+          "y": 0.2096,
           "uniqueID": "id-7552",
           "fileName": "Scan-Corrected.glb",
           "name": "Import",
@@ -109,9 +109,38 @@
           "repoOwner": "BarbourSmith",
           "repoName": "Door_Crack_Fill",
           "SVGwidth": 10
+        },
+        {
+          "atomType": "Move",
+          "x": 0.5509,
+          "y": 0.4873,
+          "uniqueID": "id-7562",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
+            },
+            {
+              "name": "zDist",
+              "ioValue": 11
+            }
+          ]
         }
       ],
       "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-7293",
+          "ap2ID": "id-7562"
+        },
         {
           "ap2Name": "number or geometry",
           "ap1ID": "id-7552",
