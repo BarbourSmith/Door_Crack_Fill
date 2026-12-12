@@ -52,8 +52,8 @@
         },
         {
           "atomType": "Import",
-          "x": 0.4577,
-          "y": 0.2096,
+          "x": 0.4808,
+          "y": 0.1813,
           "uniqueID": "id-7552",
           "fileName": "Scan-Corrected.glb",
           "name": "Import",
@@ -89,8 +89,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.42,
-          "y": 0.35,
+          "x": 0.4101,
+          "y": 0.2408,
           "uniqueID": "id-7616",
           "name": "Photo 1",
           "topLevel": false,
@@ -569,8 +569,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3585,
-      "y": 0.796,
+      "x": 0.3644,
+      "y": 0.8074,
       "uniqueID": "id-7414",
       "name": "Gap Filler",
       "ioValues": [
