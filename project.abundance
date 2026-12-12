@@ -107,6 +107,768 @@
         }
       ],
       "fileTypeVersion": 1
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.4,
+      "y": 0.6,
+      "uniqueID": "id-7414",
+      "name": "Gap Filler",
+      "ioValues": [
+        {
+          "name": "Strip_Gap",
+          "ioValue": 1
+        },
+        {
+          "name": "Tongue_Depth",
+          "ioValue": 12
+        },
+        {
+          "name": "Glue_Gap",
+          "ioValue": 0.4
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-7416",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0214,
+          "y": 0.1297,
+          "uniqueID": "id-7418",
+          "name": "Strip_Gap",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0214,
+          "y": 0.2075,
+          "uniqueID": "id-7421",
+          "name": "Tongue_Depth",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0214,
+          "y": 0.2853,
+          "uniqueID": "id-7424",
+          "name": "Glue_Gap",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.35,
+          "y": 0.3,
+          "uniqueID": "id-7427",
+          "name": "Blank",
+          "ioValues": [
+            {
+              "name": "Strip_Gap",
+              "ioValue": 1
+            },
+            {
+              "name": "Tongue_Depth",
+              "ioValue": 12
+            },
+            {
+              "name": "Right_Edge",
+              "ioValue": 32
+            },
+            {
+              "name": "Left_Height",
+              "ioValue": 56
+            },
+            {
+              "name": "Right_Height",
+              "ioValue": 40.5
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-7429",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0214,
+              "y": 0.1297,
+              "uniqueID": "id-7431",
+              "name": "Strip_Gap",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0214,
+              "y": 0.2075,
+              "uniqueID": "id-7434",
+              "name": "Tongue_Depth",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0214,
+              "y": 0.2853,
+              "uniqueID": "id-7437",
+              "name": "Right_Edge",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0214,
+              "y": 0.3632,
+              "uniqueID": "id-7440",
+              "name": "Left_Height",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0214,
+              "y": 0.441,
+              "uniqueID": "id-7443",
+              "name": "Right_Height",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.35,
+              "y": 0.3,
+              "uniqueID": "id-7446",
+              "name": "Beveled Outline",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-7448",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Constant",
+                  "x": 0.1,
+                  "y": 0.8,
+                  "uniqueID": "id-7450",
+                  "name": "Bevel",
+                  "value": 1
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.2,
+                  "y": 0.3,
+                  "uniqueID": "id-7452",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 31,
+                      "currentEquation": "Right_Edge - Strip_Gap"
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 10,
+                      "currentEquation": "Tongue_Depth - 2 * Bevel"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.45,
+                  "y": 0.3,
+                  "uniqueID": "id-7456",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 16.5,
+                      "currentEquation": "(Right_Edge + Strip_Gap) / 2"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 6,
+                      "currentEquation": "Tongue_Depth / 2"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.2,
+                  "y": 0.55,
+                  "uniqueID": "id-7462",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 30,
+                      "currentEquation": "Right_Edge - Strip_Gap - Bevel"
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 12,
+                      "currentEquation": "Tongue_Depth"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.45,
+                  "y": 0.55,
+                  "uniqueID": "id-7466",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 17,
+                      "currentEquation": "(Right_Edge + Strip_Gap + Bevel) / 2"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 6,
+                      "currentEquation": "Tongue_Depth / 2"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "ShrinkWrap",
+                  "x": 0.7,
+                  "y": 0.42,
+                  "uniqueID": "id-7472",
+                  "name": "Shrink Wrap",
+                  "ioValues": [
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-7452",
+                  "ap2ID": "id-7456"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-7456",
+                  "ap2ID": "id-7472"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-7462",
+                  "ap2ID": "id-7466"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-7466",
+                  "ap2ID": "id-7472"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-7472",
+                  "ap2ID": "id-7448"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.52,
+              "y": 0.35,
+              "uniqueID": "id-7477",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 56,
+                  "currentEquation": "Left_Height"
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.52,
+              "y": 0.65,
+              "uniqueID": "id-7481",
+              "name": "Slanted Top",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-7483",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.15,
+                  "y": 0.5,
+                  "uniqueID": "id-7485",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 96,
+                      "currentEquation": "3 * Right_Edge"
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 32,
+                      "currentEquation": "Tongue_Depth + 20"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.33,
+                  "y": 0.5,
+                  "uniqueID": "id-7489",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 56,
+                      "currentEquation": "Left_Height"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.51,
+                  "y": 0.5,
+                  "uniqueID": "id-7493",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 26.56505117707799,
+                      "currentEquation": "atan((Left_Height - Right_Height) / (Right_Edge - Strip_Gap)) * 180 / pi"
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.69,
+                  "y": 0.5,
+                  "uniqueID": "id-7499",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 16.5,
+                      "currentEquation": "(Right_Edge + Strip_Gap) / 2"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 6,
+                      "currentEquation": "Tongue_Depth / 2"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 48.25,
+                      "currentEquation": "(Left_Height + Right_Height) / 2"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-7485",
+                  "ap2ID": "id-7489"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-7489",
+                  "ap2ID": "id-7493"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-7493",
+                  "ap2ID": "id-7499"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-7499",
+                  "ap2ID": "id-7483"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.75,
+              "y": 0.45,
+              "uniqueID": "id-7505",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7446",
+              "ap2ID": "id-7477"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-7477",
+              "ap2ID": "id-7505"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-7481",
+              "ap2ID": "id-7505"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-7505",
+              "ap2ID": "id-7429"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.35,
+          "y": 0.7,
+          "uniqueID": "id-7509",
+          "name": "Measured Door",
+          "ioValues": [
+            {
+              "name": "Glue_Gap",
+              "ioValue": 0.4
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-7511",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0214,
+              "y": 0.1297,
+              "uniqueID": "id-7513",
+              "name": "Glue_Gap",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Code",
+              "x": 0.45,
+              "y": 0.5,
+              "uniqueID": "id-7516",
+              "ioValues": [
+                {
+                  "name": "glueGap",
+                  "ioValue": 0.4
+                }
+              ],
+              "interpreterVersion": 1,
+              "code": "/**\n * The damaged corner of the door, as measured: everything the new part has to\n * stay clear of. An uneven surface lofted through depths measured from the four\n * photos (scaled by the tape measure) and checked against the 3D scan.\n *\n * Millimeters, seen from the room: X = right of the wooden strip,\n * Y = behind the door's undamaged face, Z = above the door's bottom edge.\n */\n\n// Where the sunken face was measured, right of the broken edge\nconst ACROSS = [11, 16, 21, 24.5, 27.5, 30, 32];\n\n// [height, broken edge X, depth there, depths at ACROSS..., tongue tip X, tongue room]\nconst MEASURED = [\n  [-2, 7.6, 5.9, 5.6, 5.6, 5.6, 6.0, 5.4, 4.9, 1.8, 4.9, 12.5],\n  [8, 7.6, 5.9, 5.6, 5.0, 5.2, 6.0, 4.8, 4.5, 1.6, 4.9, 12.5],\n  [14, 7.6, 5.5, 5.3, 5.0, 4.5, 5.4, 4.3, 3.5, 1.8, 4.9, 12.5],\n  [20, 7.6, 5.4, 4.9, 4.6, 4.2, 4.6, 3.5, 1.0, 1.0, 4.9, 12.5],\n  [26, 7.3, 4.6, 4.4, 3.8, 3.7, 3.9, 2.1, 1.1, 1.1, 4.7, 12.5],\n  [32, 7.0, 4.8, 3.8, 3.2, 3.4, 3.0, 2.4, 1.5, 1.0, 4.3, 12.5],\n  [38, 6.5, 5.6, 2.9, 2.9, 1.9, 2.6, 2.5, 1.5, 1.0, 4.0, 10.5],\n  [45, 5.0, 5.4, 2.6, 1.8, 1.1, 1.2, 1.9, 1.9, 1.1, 3.3, 6.4],\n  [58, 2.6, 3.8, 2.4, 1.8, 1.1, 1.2, 1.9, 1.9, 1.1, 1.6, 4.2],\n];\n\nfunction run(\n  glueGap: number = 0.4, // room left for glue all around, in mm\n): Assembly {\n  const outlines = MEASURED.map((row) => {\n    const [z, edgeX, edgeY] = row;\n    const floor = row.slice(3, 10);\n    const [tipX, room] = row.slice(10);\n    const points = [\n      [-4, room + 0.5 - glueGap], // the back of the gap, where loose debris sits\n      [tipX - glueGap, room - glueGap],\n      [edgeX - glueGap, edgeY - glueGap],\n      ...ACROSS.map((x, i) => [x, floor[i] - glueGap]),\n      [34, 0], // the undamaged face starts here\n      [45, 0],\n      [45, 40],\n      [-4, 40],\n    ];\n    let pen = replicad.draw(points[0]);\n    for (const p of points.slice(1)) pen = pen.lineTo(p);\n    return pen.close().sketchOnPlane(\"XY\", z);\n  });\n  const door = outlines[0].loftWith(outlines.slice(1), { ruled: true });\n  return new Assembly({\n    geometry: door,\n    color: \"#C9C2B8\",\n    tags: [\"measured door\"],\n  });\n}\n",
+              "compiledCode": "\"use strict\";\n/**\n * The damaged corner of the door, as measured: everything the new part has to\n * stay clear of. An uneven surface lofted through depths measured from the four\n * photos (scaled by the tape measure) and checked against the 3D scan.\n *\n * Millimeters, seen from the room: X = right of the wooden strip,\n * Y = behind the door's undamaged face, Z = above the door's bottom edge.\n */\n// Where the sunken face was measured, right of the broken edge\nconst ACROSS = [11, 16, 21, 24.5, 27.5, 30, 32];\n// [height, broken edge X, depth there, depths at ACROSS..., tongue tip X, tongue room]\nconst MEASURED = [\n    [-2, 7.6, 5.9, 5.6, 5.6, 5.6, 6.0, 5.4, 4.9, 1.8, 4.9, 12.5],\n    [8, 7.6, 5.9, 5.6, 5.0, 5.2, 6.0, 4.8, 4.5, 1.6, 4.9, 12.5],\n    [14, 7.6, 5.5, 5.3, 5.0, 4.5, 5.4, 4.3, 3.5, 1.8, 4.9, 12.5],\n    [20, 7.6, 5.4, 4.9, 4.6, 4.2, 4.6, 3.5, 1.0, 1.0, 4.9, 12.5],\n    [26, 7.3, 4.6, 4.4, 3.8, 3.7, 3.9, 2.1, 1.1, 1.1, 4.7, 12.5],\n    [32, 7.0, 4.8, 3.8, 3.2, 3.4, 3.0, 2.4, 1.5, 1.0, 4.3, 12.5],\n    [38, 6.5, 5.6, 2.9, 2.9, 1.9, 2.6, 2.5, 1.5, 1.0, 4.0, 10.5],\n    [45, 5.0, 5.4, 2.6, 1.8, 1.1, 1.2, 1.9, 1.9, 1.1, 3.3, 6.4],\n    [58, 2.6, 3.8, 2.4, 1.8, 1.1, 1.2, 1.9, 1.9, 1.1, 1.6, 4.2],\n];\nfunction run(glueGap = 0.4) {\n    const outlines = MEASURED.map((row) => {\n        const [z, edgeX, edgeY] = row;\n        const floor = row.slice(3, 10);\n        const [tipX, room] = row.slice(10);\n        const points = [\n            [-4, room + 0.5 - glueGap], // the back of the gap, where loose debris sits\n            [tipX - glueGap, room - glueGap],\n            [edgeX - glueGap, edgeY - glueGap],\n            ...ACROSS.map((x, i) => [x, floor[i] - glueGap]),\n            [34, 0], // the undamaged face starts here\n            [45, 0],\n            [45, 40],\n            [-4, 40],\n        ];\n        let pen = replicad.draw(points[0]);\n        for (const p of points.slice(1))\n            pen = pen.lineTo(p);\n        return pen.close().sketchOnPlane(\"XY\", z);\n    });\n    const door = outlines[0].loftWith(outlines.slice(1), { ruled: true });\n    return new Assembly({\n        geometry: door,\n        color: \"#C9C2B8\",\n        tags: [\"measured door\"],\n    });\n}\n"
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "glueGap",
+              "ap1ID": "id-7513",
+              "ap2ID": "id-7516"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-7516",
+              "ap2ID": "id-7511"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Difference",
+          "x": 0.58,
+          "y": 0.5,
+          "uniqueID": "id-7526",
+          "ioValues": [
+            {
+              "name": "retain",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "remove",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Tag",
+          "x": 0.76,
+          "y": 0.5,
+          "uniqueID": "id-7530",
+          "name": "printed",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "tags": [
+            "printed"
+          ]
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "Strip_Gap",
+          "ap1ID": "id-7418",
+          "ap2ID": "id-7427"
+        },
+        {
+          "ap2Name": "Tongue_Depth",
+          "ap1ID": "id-7421",
+          "ap2ID": "id-7427"
+        },
+        {
+          "ap2Name": "Glue_Gap",
+          "ap1ID": "id-7424",
+          "ap2ID": "id-7509"
+        },
+        {
+          "ap2Name": "retain",
+          "ap1ID": "id-7427",
+          "ap2ID": "id-7526"
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": "id-7509",
+          "ap2ID": "id-7526"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-7526",
+          "ap2ID": "id-7530"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-7530",
+          "ap2ID": "id-7416"
+        }
+      ],
+      "fileTypeVersion": 1
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.62,
+      "y": 0.8,
+      "uniqueID": "id-7533",
+      "name": "For Printing",
+      "ioValues": [
+        {
+          "name": "Part",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-7535",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0214,
+          "y": 0.1297,
+          "uniqueID": "id-7537",
+          "name": "Part",
+          "type": "geometry",
+          "options": []
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.45,
+          "y": 0.5,
+          "uniqueID": "id-7540",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 90
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 0
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 0
+            }
+          ]
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-7537",
+          "ap2ID": "id-7540"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-7540",
+          "ap2ID": "id-7535"
+        }
+      ],
+      "fileTypeVersion": 1
+    },
+    {
+      "atomType": "Export",
+      "x": 0.82,
+      "y": 0.8,
+      "uniqueID": "id-7546",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STL",
+          "currentEquation": "STL"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Door Gap Filler",
+          "currentEquation": "Door Gap Filler"
+        }
+      ],
+      "type": "STL",
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Door Gap Filler"
     }
   ],
   "allConnectors": [
@@ -114,6 +876,16 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-7289",
       "ap2ID": "id-7287"
+    },
+    {
+      "ap2Name": "Part",
+      "ap1ID": "id-7414",
+      "ap2ID": "id-7533"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-7533",
+      "ap2ID": "id-7546"
     }
   ],
   "unitsKey": "MM",
