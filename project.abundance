@@ -52,54 +52,6 @@
         },
         {
           "atomType": "Import",
-          "x": 0.4828,
-          "y": 0.7082,
-          "uniqueID": "id-7295",
-          "fileName": "09B9BD66-274A-421B-B270-29691E7AAA77.JPG",
-          "name": "Import",
-          "type": "JPG",
-          "repoOwner": "BarbourSmith",
-          "repoName": "Door_Crack_Fill",
-          "SVGwidth": 10
-        },
-        {
-          "atomType": "Import",
-          "x": 0.4173,
-          "y": 0.6459,
-          "uniqueID": "id-7297",
-          "fileName": "1A7F4F4E-7FCE-4C11-B0F2-78F3B515FB06.JPG",
-          "name": "Import",
-          "type": "JPG",
-          "repoOwner": "BarbourSmith",
-          "repoName": "Door_Crack_Fill",
-          "SVGwidth": 10
-        },
-        {
-          "atomType": "Import",
-          "x": 0.6561,
-          "y": 0.6006,
-          "uniqueID": "id-7299",
-          "fileName": "1569F429-A126-4DED-B169-CD2340FA12F0.JPG",
-          "name": "Import",
-          "type": "JPG",
-          "repoOwner": "BarbourSmith",
-          "repoName": "Door_Crack_Fill",
-          "SVGwidth": 10
-        },
-        {
-          "atomType": "Import",
-          "x": 0.5933,
-          "y": 0.813,
-          "uniqueID": "id-7301",
-          "fileName": "1C9DDC1B-877A-4C63-AA4F-494EE4034350.JPG",
-          "name": "Import",
-          "type": "JPG",
-          "repoOwner": "BarbourSmith",
-          "repoName": "Door_Crack_Fill",
-          "SVGwidth": 10
-        },
-        {
-          "atomType": "Import",
           "x": 0.4577,
           "y": 0.2096,
           "uniqueID": "id-7552",
@@ -108,7 +60,8 @@
           "type": "GLB",
           "repoOwner": "BarbourSmith",
           "repoName": "Door_Crack_Fill",
-          "SVGwidth": 10
+          "SVGwidth": 10,
+          "opacity": 0.35
         },
         {
           "atomType": "Move",
@@ -133,6 +86,446 @@
               "ioValue": 11
             }
           ]
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.42,
+          "y": 0.35,
+          "uniqueID": "id-7616",
+          "name": "Photo 1",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-7618",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Import",
+              "x": 0.4828,
+              "y": 0.7082,
+              "uniqueID": "id-7620",
+              "fileName": "09B9BD66-274A-421B-B270-29691E7AAA77.JPG",
+              "name": "Import",
+              "type": "JPG",
+              "repoOwner": "BarbourSmith",
+              "repoName": "Door_Crack_Fill",
+              "SVGwidth": 10,
+              "referenceWidth": 173.3
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.4,
+              "y": 0.35,
+              "uniqueID": "id-7621",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 58.93
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": -2.01
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": -5.26
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.5,
+              "y": 0.35,
+              "uniqueID": "id-7622",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 26.2
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 7
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 8.9
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7620",
+              "ap2ID": "id-7621"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7621",
+              "ap2ID": "id-7622"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-7622",
+              "ap2ID": "id-7618"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.42,
+          "y": 0.5,
+          "uniqueID": "id-7634",
+          "name": "Photo 2",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-7636",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Import",
+              "x": 0.4173,
+              "y": 0.6459,
+              "uniqueID": "id-7638",
+              "fileName": "1A7F4F4E-7FCE-4C11-B0F2-78F3B515FB06.JPG",
+              "name": "Import",
+              "type": "JPG",
+              "repoOwner": "BarbourSmith",
+              "repoName": "Door_Crack_Fill",
+              "SVGwidth": 10,
+              "referenceWidth": 192.1
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.4,
+              "y": 0.5,
+              "uniqueID": "id-7639",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 61.41
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": -0.09
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": -33.69
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.5,
+              "y": 0.5,
+              "uniqueID": "id-7640",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 23.4
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 14
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 10.4
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7638",
+              "ap2ID": "id-7639"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7639",
+              "ap2ID": "id-7640"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-7640",
+              "ap2ID": "id-7636"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.42,
+          "y": 0.65,
+          "uniqueID": "id-7652",
+          "name": "Photo 3",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-7654",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Import",
+              "x": 0.6561,
+              "y": 0.6006,
+              "uniqueID": "id-7656",
+              "fileName": "1569F429-A126-4DED-B169-CD2340FA12F0.JPG",
+              "name": "Import",
+              "type": "JPG",
+              "repoOwner": "BarbourSmith",
+              "repoName": "Door_Crack_Fill",
+              "SVGwidth": 10,
+              "referenceWidth": 184.6
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.4,
+              "y": 0.65,
+              "uniqueID": "id-7657",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 54.24
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": -2.42
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": -7.11
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.5,
+              "y": 0.65,
+              "uniqueID": "id-7658",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 17.6
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": -4.9
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": -11.3
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7656",
+              "ap2ID": "id-7657"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7657",
+              "ap2ID": "id-7658"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-7658",
+              "ap2ID": "id-7654"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.42,
+          "y": 0.8,
+          "uniqueID": "id-7670",
+          "name": "Photo 4",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-7672",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Import",
+              "x": 0.5933,
+              "y": 0.813,
+              "uniqueID": "id-7674",
+              "fileName": "1C9DDC1B-877A-4C63-AA4F-494EE4034350.JPG",
+              "name": "Import",
+              "type": "JPG",
+              "repoOwner": "BarbourSmith",
+              "repoName": "Door_Crack_Fill",
+              "SVGwidth": 10,
+              "referenceWidth": 172.3
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.4,
+              "y": 0.8,
+              "uniqueID": "id-7675",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 48.62
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 2.59
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": 14.29
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.5,
+              "y": 0.8,
+              "uniqueID": "id-7676",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 15.8
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 35.3
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 32.6
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7674",
+              "ap2ID": "id-7675"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-7675",
+              "ap2ID": "id-7676"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-7676",
+              "ap2ID": "id-7672"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.68,
+          "y": 0.5,
+          "uniqueID": "id-7688",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": false
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape5",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape6",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
         }
       ],
       "allConnectors": [
@@ -142,8 +535,33 @@
           "ap2ID": "id-7562"
         },
         {
-          "ap2Name": "number or geometry",
+          "ap2Name": "Shape 1",
           "ap1ID": "id-7552",
+          "ap2ID": "id-7688"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-7616",
+          "ap2ID": "id-7688"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-7634",
+          "ap2ID": "id-7688"
+        },
+        {
+          "ap2Name": "Shape4",
+          "ap1ID": "id-7652",
+          "ap2ID": "id-7688"
+        },
+        {
+          "ap2Name": "Shape5",
+          "ap1ID": "id-7670",
+          "ap2ID": "id-7688"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-7688",
           "ap2ID": "id-7291"
         }
       ],
