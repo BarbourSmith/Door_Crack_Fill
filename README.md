@@ -6,5 +6,27 @@
 
 
 
- 
+ # Door Crack Fill
+
+A 3D printed patch for the rotted bottom corner of a door. The flat face sits flush with the door, the back follows the measured damage, and the tongue slides into the gap beside the wooden strip.
+
+**Print:** use the Export atom. The part lies on its front face and needs no supports.
+
+**Fit:**
+
+1. Scrape the loose, rotted wood out of the gap and off the sunken area, and harden what's left.
+2. Test the fit dry. The part's bottom edge lines up with the bottom of the door.
+3. Glue it to the door only, not to the wooden strip, so the door can still open.
+4. Fill the seams along the top and right edges, then paint.
+
+**Adjust**, on the Gap Filler molecule:
+
+- `Strip_Gap`: space left beside the wooden strip, in mm.
+- `Glue_Gap`: space left behind the part for glue, in mm.
+- `Tongue_Depth`: how far the part reaches into the gap, up to about 12 mm.
+
+**Scan:** the original phone scan is mirrored left to right. `Scan-Corrected.glb` is the same scan turned the right way round, squared to the door, and scaled to the tape measure in the photos.
+
+
+
 

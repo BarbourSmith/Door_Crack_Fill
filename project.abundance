@@ -97,12 +97,24 @@
           "repoOwner": "BarbourSmith",
           "repoName": "Door_Crack_Fill",
           "SVGwidth": 10
+        },
+        {
+          "atomType": "Import",
+          "x": 0.45,
+          "y": 0.2,
+          "uniqueID": "id-7552",
+          "fileName": "Scan-Corrected.glb",
+          "name": "Import",
+          "type": "GLB",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Door_Crack_Fill",
+          "SVGwidth": 10
         }
       ],
       "allConnectors": [
         {
           "ap2Name": "number or geometry",
-          "ap1ID": "id-7293",
+          "ap1ID": "id-7552",
           "ap2ID": "id-7291"
         }
       ],
@@ -110,8 +122,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4,
-      "y": 0.6,
+      "x": 0.3585,
+      "y": 0.796,
       "uniqueID": "id-7414",
       "name": "Gap Filler",
       "ioValues": [
@@ -764,8 +776,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.62,
-      "y": 0.8,
+      "x": 0.6349,
+      "y": 0.6601,
       "uniqueID": "id-7533",
       "name": "For Printing",
       "ioValues": [
@@ -848,8 +860,8 @@
         },
         {
           "name": "File Type",
-          "ioValue": "STL",
-          "currentEquation": "STL"
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
         },
         {
           "name": "Resolution (dpi)",
@@ -865,17 +877,56 @@
           "currentEquation": "Door Gap Filler"
         }
       ],
-      "type": "STL",
+      "type": "STEP",
       "resolution": 96,
       "importIndex": 0,
       "partName": "Door Gap Filler"
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.68,
+      "y": 0.4,
+      "uniqueID": "id-7554",
+      "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": false
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Readme",
+      "x": 0.12,
+      "y": 0.15,
+      "uniqueID": "id-7560",
+      "name": "README",
+      "ioValues": [
+        {
+          "name": "value",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "readMeText": "# Door Crack Fill\n\nA 3D printed patch for the rotted bottom corner of a door. The flat face sits flush with the door, the back follows the measured damage, and the tongue slides into the gap beside the wooden strip.\n\n**Print:** use the Export atom. The part lies on its front face and needs no supports.\n\n**Fit:**\n\n1. Scrape the loose, rotted wood out of the gap and off the sunken area, and harden what's left.\n2. Test the fit dry. The part's bottom edge lines up with the bottom of the door.\n3. Glue it to the door only, not to the wooden strip, so the door can still open.\n4. Fill the seams along the top and right edges, then paint.\n\n**Adjust**, on the Gap Filler molecule:\n\n- `Strip_Gap`: space left beside the wooden strip, in mm.\n- `Glue_Gap`: space left behind the part for glue, in mm.\n- `Tongue_Depth`: how far the part reaches into the gap, up to about 12 mm.\n\n**Scan:** the original phone scan is mirrored left to right. `Scan-Corrected.glb` is the same scan turned the right way round, squared to the door, and scaled to the tape measure in the photos.\n",
+      "global": true
     }
   ],
   "allConnectors": [
     {
-      "ap2Name": "number or geometry",
+      "ap2Name": "Shape2",
       "ap1ID": "id-7289",
-      "ap2ID": "id-7287"
+      "ap2ID": "id-7554"
     },
     {
       "ap2Name": "Part",
@@ -883,9 +934,19 @@
       "ap2ID": "id-7533"
     },
     {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-7414",
+      "ap2ID": "id-7554"
+    },
+    {
       "ap2Name": "geometry",
       "ap1ID": "id-7533",
       "ap2ID": "id-7546"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-7554",
+      "ap2ID": "id-7287"
     }
   ],
   "unitsKey": "MM",
