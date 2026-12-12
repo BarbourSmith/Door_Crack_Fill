@@ -76,8 +76,8 @@
         },
         {
           "atomType": "Import",
-          "x": 0.5489,
-          "y": 0.4363,
+          "x": 0.6561,
+          "y": 0.6006,
           "uniqueID": "id-7299",
           "fileName": "1569F429-A126-4DED-B169-CD2340FA12F0.JPG",
           "name": "Import",
@@ -109,7 +109,13 @@
       "fileTypeVersion": 1
     }
   ],
-  "allConnectors": [],
+  "allConnectors": [
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-7289",
+      "ap2ID": "id-7287"
+    }
+  ],
   "unitsKey": "MM",
   "fileTypeVersion": 1,
   "filetypeVersion": 1
