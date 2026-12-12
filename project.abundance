@@ -1,13 +1,116 @@
 {
-    "atomType": "Molecule",
-    "x": 0,
-    "y": 0,
-    "uniqueID": "id-7286",
-    "name": "Door_Crack_Fill",
-    "topLevel": true,
-    "allAtoms": [],
-    "allConnectors": [],
-    "unitsKey": "MM",
-    "fileTypeVersion": 1,
-    "filetypeVersion": 1
+  "atomType": "Molecule",
+  "x": 0,
+  "y": 0,
+  "uniqueID": "id-7286",
+  "name": "Door_Crack_Fill",
+  "topLevel": true,
+  "allAtoms": [
+    {
+      "atomType": "Output",
+      "x": 0.98,
+      "y": 0.5,
+      "uniqueID": "id-7287",
+      "ioValues": [
+        {
+          "name": "number or geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.2493,
+      "y": 0.5042,
+      "uniqueID": "id-7289",
+      "name": "References",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-7291",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Import",
+          "x": 0.3929,
+          "y": 0.4023,
+          "uniqueID": "id-7293",
+          "fileName": "AbundanceScan-2026-12-12_142123.glb",
+          "name": "Import",
+          "type": "GLB",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Door_Crack_Fill",
+          "SVGwidth": 10
+        },
+        {
+          "atomType": "Import",
+          "x": 0.4828,
+          "y": 0.7082,
+          "uniqueID": "id-7295",
+          "fileName": "09B9BD66-274A-421B-B270-29691E7AAA77.JPG",
+          "name": "Import",
+          "type": "JPG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Door_Crack_Fill",
+          "SVGwidth": 10
+        },
+        {
+          "atomType": "Import",
+          "x": 0.4173,
+          "y": 0.6459,
+          "uniqueID": "id-7297",
+          "fileName": "1A7F4F4E-7FCE-4C11-B0F2-78F3B515FB06.JPG",
+          "name": "Import",
+          "type": "JPG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Door_Crack_Fill",
+          "SVGwidth": 10
+        },
+        {
+          "atomType": "Import",
+          "x": 0.5489,
+          "y": 0.4363,
+          "uniqueID": "id-7299",
+          "fileName": "1569F429-A126-4DED-B169-CD2340FA12F0.JPG",
+          "name": "Import",
+          "type": "JPG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Door_Crack_Fill",
+          "SVGwidth": 10
+        },
+        {
+          "atomType": "Import",
+          "x": 0.5933,
+          "y": 0.813,
+          "uniqueID": "id-7301",
+          "fileName": "1C9DDC1B-877A-4C63-AA4F-494EE4034350.JPG",
+          "name": "Import",
+          "type": "JPG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Door_Crack_Fill",
+          "SVGwidth": 10
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-7293",
+          "ap2ID": "id-7291"
+        }
+      ],
+      "fileTypeVersion": 1
+    }
+  ],
+  "allConnectors": [],
+  "unitsKey": "MM",
+  "fileTypeVersion": 1,
+  "filetypeVersion": 1
 }
